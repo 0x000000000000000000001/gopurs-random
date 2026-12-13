@@ -1,9 +1,7 @@
+package random
 
+import "math/rand/v2"
 
-import (
-	"math/rand"
-)
-
-func Random(_ interface{}) float64 {
+func Random() float64 {
 	return rand.Float64()
 }

@@ -1,1 +1,31 @@
-spago.go.yaml
+package:
+  name: random
+  dependencies:
+    - effect
+    - integers
+    - prelude
+
+  test:
+    main: Test.Main
+    dependencies:
+      - assert
+      - console
+
+workspace:
+  packageSet:
+    registry: 77.10.1
+  extraPackages:
+    assert:
+      path: "../gopurs-assert"
+    console:
+      path: "../gopurs-console"
+    effect:
+      path: "../gopurs-effect"
+    functions:
+      path: "../gopurs-functions"
+    integers:
+      path: "../gopurs-integers"
+    numbers:
+      path: "../gopurs-numbers"
+    prelude:
+      path: "../gopurs-prelude"
